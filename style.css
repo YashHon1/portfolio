@@ -1,0 +1,53 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #faf8f8;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: #333;
+  color: rgb(243, 247, 17);
+  padding: 10px 20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: #007bff;
+  color: white;
+}
+
+section {
+  padding: 40px;
+}
+
+.project {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+}
+button, a {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 5px 0;
+}
